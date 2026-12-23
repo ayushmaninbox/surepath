@@ -1,0 +1,9 @@
+.DS_Store
+node_modules
+.env
+*.log
+*.traineddata
+backups
+.next
+next-env.d.ts
+*.tsbuildinfo
