@@ -793,6 +793,7 @@ header + .row {
 /* Tables. The best row sticks out past the text, so its text stays in line */
 table {
   width: 100%;
+  overflow-wrap: normal; /* never split a number */
   border-collapse: separate;
   border-spacing: 0;
 }
@@ -1378,7 +1379,7 @@ main > .btn + details {
 }
 .chart text {
   fill: var(--dim);
-  font: 500 13.5px var(--sans);
+  font: 500 14.5px var(--sans);
   text-anchor: middle;
 }
 .chart .value {
